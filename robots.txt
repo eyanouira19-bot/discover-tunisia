@@ -1,3 +1,4 @@
-
 User-agent: *
 Allow: /
+
+Sitemap: https://eyanouira19-bot.github.io/discover-tunisia/sitemap.xml
